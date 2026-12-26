@@ -1,2 +1,3 @@
-# ai-shorts-factory-site
-Official information and privacy policy for AI Shorts Factory
+# AI Shorts Factory public information site
+
+Static homepage, privacy policy and terms. No private application source or credentials. Enable GitHub Pages from main, root directory.
